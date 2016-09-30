@@ -1,4 +1,4 @@
-# Challenge 1: Google CodeJam 2011 Qualifiers 
+### Challenge 1: Google CodeJam 2011 Qualifiers 
 
 Problem A. Bot Trust
 
