@@ -1,4 +1,3 @@
-<br>
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current Challenge:
 Google Code Jam 2011 Qualifiers: <br>
 Problem B: [Magicka](https://code.google.com/codejam/contest/975485/dashboard#s=p1)  
