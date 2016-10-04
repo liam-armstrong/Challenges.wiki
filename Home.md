@@ -6,4 +6,4 @@ Problem B: [Magicka](https://code.google.com/codejam/contest/975485/dashboard#s=
 Google Code Jam 2011 Qualifiers: 
 Problem A: [Bot Trust](https://code.google.com/codejam/contest/975485/dashboard)
 
-[[https://github.com/liam-armstrong/Challenges/blob/master/images/BotTrustComplete.JPG|alt=bottrustproof]]
+[[https://github.com/liam-armstrong/Challenges/blob/master/images/BotTrustComplete.JPG|alt=bottrustproof|size=100px]]
