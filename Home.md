@@ -1,10 +1,13 @@
-### Current Challenge:
-Google Code Jam 2011 Qualifiers: 
-Problem B: [Magicka](https://code.google.com/codejam/contest/975485/dashboard#s=p1)
+<br>
+### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current Challenge:
+Google Code Jam 2011 Qualifiers: <br>
+Problem B: [Magicka](https://code.google.com/codejam/contest/975485/dashboard#s=p1)  
+  <br>
+  
+### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Completed:
 
-#### Completed:
-Google Code Jam 2011 Qualifiers: 
-Problem A: [Bot Trust](https://code.google.com/codejam/contest/975485/dashboard)
+Google Code Jam 2011 Qualifiers: <br>
+Problem A: [Bot Trust](https://code.google.com/codejam/contest/975485/dashboard) 
 
-[[https://github.com/liam-armstrong/Challenges/tree/master/images/BotTrustComplete.JPG |alt=bottrustproof]]
-
+<img src="https://github.com/liam-armstrong/Challenges/blob/master/images/BotTrustComplete.JPG" width="375">
+  
